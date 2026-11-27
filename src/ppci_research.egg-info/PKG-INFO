@@ -1,0 +1,18 @@
+Metadata-Version: 2.4
+Name: ppci-research
+Version: 0.1.0
+Summary: Offline, evidence-grounded PPCI research infrastructure
+Requires-Python: >=3.11
+License-File: LICENSE_or_NOTICE.md
+Requires-Dist: pydantic<3,>=2
+Requires-Dist: numpy<3,>=2
+Requires-Dist: scipy<2,>=1.14
+Requires-Dist: matplotlib<4,>=3.9
+Provides-Extra: dev
+Requires-Dist: pytest>=8; extra == "dev"
+Requires-Dist: ruff>=0.9; extra == "dev"
+Provides-Extra: tracking
+Requires-Dist: mlflow-skinny<4,>=3; extra == "tracking"
+Requires-Dist: sqlalchemy<3,>=2; extra == "tracking"
+Requires-Dist: alembic>=1.13; extra == "tracking"
+Dynamic: license-file

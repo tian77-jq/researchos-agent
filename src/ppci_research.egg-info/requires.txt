@@ -1,0 +1,13 @@
+pydantic<3,>=2
+numpy<3,>=2
+scipy<2,>=1.14
+matplotlib<4,>=3.9
+
+[dev]
+pytest>=8
+ruff>=0.9
+
+[tracking]
+mlflow-skinny<4,>=3
+sqlalchemy<3,>=2
+alembic>=1.13

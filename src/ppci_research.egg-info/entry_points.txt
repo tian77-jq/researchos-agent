@@ -1,0 +1,2 @@
+[console_scripts]
+ppci = ppci_research.cli:main
